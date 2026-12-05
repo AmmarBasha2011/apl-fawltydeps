@@ -1,0 +1,20 @@
+{
+  "name": "fawltydeps",
+  "package": "fawltydeps",
+  "version": "1.0.0",
+  "title": "مكتبة fawltydeps — مكتبة fawltydeps للغة APL للغة APL",
+  "description": "مكتبة fawltydeps للغة APL. كلمات عربية للغة APL تلف حزمة fawltydeps.",
+  "entry": "fawltydeps_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fawltydeps"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fawltydeps"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fawltydeps"
+}
